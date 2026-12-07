@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS Journey Blog | From 1st Year to OJT</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.jpg" alt="CS Journey Blog logo" class="brand-logo">
+        <span>Journey Blog</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-eyebrow">SE101 • Software Engineering 1</span>
+      <h1>My Computer Science Journey: 1st Year to OJT</h1>
+      <p>
+        A personal blog by <strong>Richard Jr N. Abiol</strong> documenting four years of Computer Science subjects,
+        team projects, debugging hurdles, On-the-Job Training milestones, and final reflections.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-value">4 Years</span>
+          <span class="stat-label">CS Foundations to Capstone</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">3 OJT Logs</span>
+          <span class="stat-label">Industry Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">8 Posts</span>
+          <span class="stat-label">Full Journey Log</span>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Filter and search blog posts">
+      <div class="controls-bar">
+        <div class="filter-tabs" role="tablist">
+          <button type="button" class="filter-btn" data-filter="year">1st–4th Year</button>
+          <button type="button" class="filter-btn" data-filter="ojt">OJT Logs</button>
+          <button type="button" class="filter-btn" data-filter="reflection">Final Reflection</button>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="search-input" placeholder="Search topics, tags, or year..." aria-label="Search blog posts">
+        </div>
+      </div>
+
+      <div class="posts-grid" id="posts-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Richard Jr N. Abiol &bull; Built with plain HTML, CSS, and JavaScript for SE101.</p>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
